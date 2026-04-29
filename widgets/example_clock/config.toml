@@ -1,0 +1,11 @@
+# Clock Widget Configuration
+
+# Timezone for the clock display
+# Examples: "Europe/Berlin", "America/New_York", "Asia/Tokyo", "UTC"
+timezone = "Europe/Berlin"
+
+# Show seconds (true/false)
+show_seconds = true
+
+# 24-hour format (true/false)
+use_24h_format = true

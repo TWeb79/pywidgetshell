@@ -1,0 +1,14 @@
+# System Monitor Widget Configuration
+
+# Disk path to monitor (default: root filesystem)
+# On macOS, you might want to use "/Volumes/YourDrive"
+disk_path = "/"
+
+# Update interval in seconds
+update_interval = 2
+
+# Show CPU temperature (requires psutil with temperature support)
+show_cpu_temp = false
+
+# Show network stats
+show_network = false

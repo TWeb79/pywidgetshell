@@ -1,0 +1,46 @@
+# WidgetShell Application Configuration
+
+# Window settings
+[window]
+# Initial window position (set to null for center)
+x = null
+y = null
+width = 800
+height = 600
+
+# Sidebar collapsed by default
+sidebar_collapsed = false
+
+# Widgets configuration
+[widgets]
+# Enable/disable widgets by default
+# Format: widget_id = { enabled = true, visible = true, position = { x = 50, y = 50 } }
+
+[widgets.example_clock]
+enabled = true
+visible = true
+position = { x = 50, y = 50 }
+
+[widgets.example_sysmonitor]
+enabled = true
+visible = true
+position = { x = 270, y = 50 }
+
+# Appearance settings
+[appearance]
+# Follow system appearance (true/false)
+follow_system = true
+
+# Force dark mode (overrides follow_system if true)
+force_dark = null
+
+# Force light mode (overrides follow_system if true)
+force_light = null
+
+# Performance settings
+[performance]
+# Enable animations
+animations_enabled = true
+
+# Reduce motion (respects macOS accessibility setting)
+respect_reduce_motion = true
